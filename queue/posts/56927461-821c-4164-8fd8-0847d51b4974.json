@@ -12,13 +12,14 @@
   "timezone": "Asia/Calcutta",
   "platforms": {
     "instagram": {
-      "status": "scheduled"
+      "status": "cancelled"
     },
     "facebook": {
-      "status": "scheduled"
+      "status": "cancelled"
     },
     "youtube": {
-      "status": "scheduled"
+      "status": "cancelled"
     }
-  }
+  },
+  "cancelled_at": "2026-12-08T13:38:23.616Z"
 }
